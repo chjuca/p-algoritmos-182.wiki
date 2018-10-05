@@ -7,3 +7,5 @@
 * git push: Subir los Archivos
 _____
 [git pull]
+### Captura de Git
+![img](https://github.com/chjuca/p-algoritmos-182/raw/master/images/imagen1.jpg)
