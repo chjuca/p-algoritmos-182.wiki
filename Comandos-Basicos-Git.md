@@ -1,6 +1,7 @@
-git clone
-git add
-git commit -a -m " M E N S A J E "
+git clone: Hacer un clon en la maquina
+git add: Agregar archivos
+\tgit add .: Agregar todo lo nuevo
+git commit -a -m " M E N S A J E ": 
 git push
 ________________
-[gi pull]
+[git pull]
